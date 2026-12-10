@@ -1,0 +1,5 @@
+{
+  "labels": {"billing": ["invoice"], "queue": ["backoff"]},
+  "baseline": {"billing": ["invoice"], "queue": ["timeout", "backoff"]},
+  "candidate": {"billing": ["pricing", "invoice"], "queue": ["backoff"]}
+}
