@@ -1,0 +1,5 @@
+[
+  {"id":"full-guide","tokens":8,"value":10},
+  {"id":"queue-limit","tokens":5,"value":7},
+  {"id":"retry-policy","tokens":5,"value":7}
+]
