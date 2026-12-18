@@ -1,0 +1,32 @@
+[
+  {
+    "confidence": 0.95,
+    "expected": "billing",
+    "predicted": "billing"
+  },
+  {
+    "confidence": 0.9,
+    "expected": "queue",
+    "predicted": "queue"
+  },
+  {
+    "confidence": 0.85,
+    "expected": "results",
+    "predicted": "results"
+  },
+  {
+    "confidence": 0.8,
+    "expected": "billing",
+    "predicted": "billing"
+  },
+  {
+    "confidence": 0.6,
+    "expected": "billing",
+    "predicted": "queue"
+  },
+  {
+    "confidence": 0.4,
+    "expected": "queue",
+    "predicted": "billing"
+  }
+]

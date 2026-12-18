@@ -1,5 +1,6 @@
 # Daily Projects
 
+- 2026-12-18 — [Intent Threshold](projects/2026-12-18-intent-threshold/). Four tests passed. The synthetic demo showed how abstention changed coverage and accuracy.
 - 2026-12-17 — [Batch Replay](projects/2026-12-17-batch-replay/). Four tests passed. Simulated P95 latency fell from 42 ms to 24 ms on the demo trace.
 - 2026-12-16 — [Context Pack](projects/2026-12-16-context-pack/). Four tests passed. The synthetic demo packed 14 relevance points into a 10-token budget.
 - 2026-12-13 — [Corpus Sync](projects/2026-12-13-corpus-sync/). Four tests passed. Real SQLite queries confirmed stale text disappeared and an identical retry changed zero documents.
