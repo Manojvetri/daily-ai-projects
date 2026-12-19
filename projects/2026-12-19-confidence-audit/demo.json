@@ -1,0 +1,6 @@
+[
+  {"confidence": 0.9, "correct": true},
+  {"confidence": 0.9, "correct": false},
+  {"confidence": 0.5, "correct": true},
+  {"confidence": 0.5, "correct": false}
+]

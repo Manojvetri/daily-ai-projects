@@ -1,5 +1,6 @@
 # Daily Projects
 
+- 2026-12-19 — [Confidence Audit](projects/2026-12-19-confidence-audit/). Four tests passed. The synthetic calibration demo measured ECE of 0.20 and correctness Brier loss of 0.33.
 - 2026-12-18 — [Intent Threshold](projects/2026-12-18-intent-threshold/). Four tests passed. The synthetic demo showed how abstention changed coverage and accuracy.
 - 2026-12-17 — [Batch Replay](projects/2026-12-17-batch-replay/). Four tests passed. Simulated P95 latency fell from 42 ms to 24 ms on the demo trace.
 - 2026-12-16 — [Context Pack](projects/2026-12-16-context-pack/). Four tests passed. The synthetic demo packed 14 relevance points into a 10-token budget.
