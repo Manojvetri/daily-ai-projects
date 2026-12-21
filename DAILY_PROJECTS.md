@@ -1,5 +1,6 @@
 # Daily Projects
 
+- 2026-12-21 — [Quantization Check](projects/2026-12-21-quantization-check/). Four tests passed. The synthetic paired demo identified three regressions and one gain.
 - 2026-12-20 — [Rank Fusion](projects/2026-12-20-rank-fusion/). Four tests passed. The synthetic demo promoted a document shared by two retrievers.
 - 2026-12-19 — [Confidence Audit](projects/2026-12-19-confidence-audit/). Four tests passed. The synthetic calibration demo measured ECE of 0.20 and correctness Brier loss of 0.33.
 - 2026-12-18 — [Intent Threshold](projects/2026-12-18-intent-threshold/). Four tests passed. The synthetic demo showed how abstention changed coverage and accuracy.

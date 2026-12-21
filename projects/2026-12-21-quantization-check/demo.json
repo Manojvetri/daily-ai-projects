@@ -1,0 +1,52 @@
+[
+  {
+    "id": "case-1",
+    "reference": true,
+    "quantized": true
+  },
+  {
+    "id": "case-2",
+    "reference": true,
+    "quantized": true
+  },
+  {
+    "id": "case-3",
+    "reference": true,
+    "quantized": true
+  },
+  {
+    "id": "case-4",
+    "reference": true,
+    "quantized": true
+  },
+  {
+    "id": "case-5",
+    "reference": true,
+    "quantized": true
+  },
+  {
+    "id": "case-6",
+    "reference": true,
+    "quantized": false
+  },
+  {
+    "id": "case-7",
+    "reference": true,
+    "quantized": false
+  },
+  {
+    "id": "case-8",
+    "reference": true,
+    "quantized": false
+  },
+  {
+    "id": "case-9",
+    "reference": false,
+    "quantized": true
+  },
+  {
+    "id": "case-10",
+    "reference": false,
+    "quantized": false
+  }
+]
