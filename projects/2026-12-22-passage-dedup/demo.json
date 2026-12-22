@@ -1,0 +1,6 @@
+[
+  {"id":"guide","text":"Clients should retry after five seconds when the worker is busy."},
+  {"id":"copy","text":"CLIENTS should retry after five seconds when the worker is busy!"},
+  {"id":"mirror","text":"Clients should retry after five seconds when the worker is busy today."},
+  {"id":"billing","text":"Invoices are sent on the first Monday of each month."}
+]
