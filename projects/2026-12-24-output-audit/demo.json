@@ -1,0 +1,7 @@
+[
+  "{\"intent\":\"queue\",\"reply\":\"Please wait.\"}",
+  "{\"intent\":\"billing\",\"reply\":\"Check your invoice.\"}",
+  "Here is your answer",
+  "{\"intent\":\"refund\",\"reply\":\"Check status.\"}",
+  "{\"intent\":\"queue\",\"reply\":\"\"}"
+]
