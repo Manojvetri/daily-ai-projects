@@ -1,0 +1,6 @@
+[
+  {"prompt_tokens":120,"ttft_ms":280,"status":"ok"},
+  {"prompt_tokens":300,"ttft_ms":500,"status":"ok"},
+  {"prompt_tokens":950,"ttft_ms":820,"status":"ok"},
+  {"prompt_tokens":610,"ttft_ms":null,"status":"error"}
+]

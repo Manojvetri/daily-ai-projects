@@ -1,5 +1,6 @@
 # Daily Projects
 
+- 2026-12-26 — [Inference SLO](projects/2026-12-26-inference-slo/). Four tests passed. The synthetic demo identified one slow response and one error.
 - 2026-12-24 — [Output Audit](projects/2026-12-24-output-audit/). Four tests passed. The synthetic demo distinguished JSON parsing failures from routing contract failures.
 - 2026-12-23 — [Citation Drift](projects/2026-12-23-citation-drift/). Four tests passed. Adjacent context resolved an otherwise ambiguous quotation.
 - 2026-12-22 — [Passage Dedup](projects/2026-12-22-passage-dedup/). Four tests passed. The synthetic demo retained two passages and recorded two duplicate aliases.
