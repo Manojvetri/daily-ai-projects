@@ -1,0 +1,18 @@
+{
+  "baseline": [
+    {
+      "role": "system",
+      "content": "Answer from the notes."
+    },
+    {
+      "role": "user",
+      "content": "What is the policy?"
+    }
+  ],
+  "candidate": [
+    {
+      "role": "user",
+      "content": "What is the policy?"
+    }
+  ]
+}

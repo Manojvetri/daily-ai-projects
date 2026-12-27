@@ -1,5 +1,6 @@
 # Daily Projects
 
+- 2026-12-27 — [History Diff](projects/2026-12-27-history-diff/). Four tests passed. The demo detected a dropped system message.
 - 2026-12-26 — [Inference SLO](projects/2026-12-26-inference-slo/). Four tests passed. The synthetic demo identified one slow response and one error.
 - 2026-12-24 — [Output Audit](projects/2026-12-24-output-audit/). Four tests passed. The synthetic demo distinguished JSON parsing failures from routing contract failures.
 - 2026-12-23 — [Citation Drift](projects/2026-12-23-citation-drift/). Four tests passed. Adjacent context resolved an otherwise ambiguous quotation.
